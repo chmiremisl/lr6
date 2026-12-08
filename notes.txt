@@ -1,2 +1,2 @@
 I'm Fedotov Fedor
-and I already know how to use git
+and I already know how to use git.
